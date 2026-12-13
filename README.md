@@ -14,4 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<img src="./assets/mario.gif" width="750">
+<div align="center">
+  <img src="./assets/coding.gif" width="900">
+</div>
