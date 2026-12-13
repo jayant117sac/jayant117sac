@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <div align="center">
-  <img src="./assets/snoopy.gif" width="900">
+  <img src="./assets/Snoopy.gif" width="900">
 </div>
